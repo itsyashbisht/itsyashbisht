@@ -1,41 +1,67 @@
-# Hi, I'm Yash 👋
+<div align="center">
 
-Full-Stack AI Engineer building RAG systems, agentic tool-calling architectures, and production web applications.
+<h1>Yash Bisht</h1>
 
-📧 [Email](mailto:yashbisht2005@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/yashbisht26) · 🐙 [GitHub](https://github.com/itsyashbisht)
+<p><strong>Full-Stack Engineer</strong> · SaaS products · Applied AI</p>
 
----
+<p>I build products end to end: interfaces, APIs, data models, billing, and AI workflows that work together.</p>
 
-## 👨‍💻 About
+<p>
+  <a href="https://linkedin.com/in/yashbisht26"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:yashbisht2005@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/itsyashbisht"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+</p>
 
-I work across the stack — Next.js and Node.js on the application layer, Postgres and pgvector for retrieval, Groq and Gemini for generation. My focus is on the parts of AI engineering that don't show up in tutorials: tool-calling loops that handle partial failures gracefully, RAG pipelines that stay accurate at scale, and multi-tenant systems where access control actually holds under real usage.
-
-Most recently I built and shipped IntelliVault, a RAG platform used to test document-intelligence workflows across isolated workspaces, and NestIQ, a hotel booking concierge with a custom agentic loop written without framework abstractions.
-
----
-
-## ⚙️ Stack
-
-**Languages**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-**Frontend**
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white) ![Framer](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-
-**Backend**
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-**Data**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Drizzle](https://img.shields.io/badge/Drizzle_ORM-C5F74F?style=flat-square&logo=drizzle&logoColor=black) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-
-**AI / LLM**
-![Groq](https://img.shields.io/badge/Groq-FF6B35?style=flat-square&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-
-**Auth / Infra**
-![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1C1C1C?style=flat-square&logo=supabase&logoColor=3ECF8E)
+</div>
 
 ---
 
-## 🎯 Currently
+## Building now
 
-Open to full-stack and AI engineering roles at product teams — particularly where the work involves RAG, agentic systems, or LLM-integrated products at production scale.
+- **Kumba AI** — Developing customer and admin portal features across organisation activation, customer operations, billing, and AI-assisted content creation. My work spans Next.js interfaces, backend workflows, data access, and Stripe integrations.
+- **YallaMashoor** — Building a MENA-focused product discovery platform with Next.js, Cloudflare Workers, D1, Drizzle, and Clerk. The product includes submission and publishing flows, Stripe checkout, and moderated AI-generated reactions. *In development.*
+
+## Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>IntelliVault</h3>
+      <p>Workspace-scoped document intelligence with ingestion, hybrid retrieval, cited streaming answers, evaluation, role-based access, and SaaS billing.</p>
+      <p><strong>Stack:</strong> Next.js · TypeScript · PostgreSQL/pgvector · Drizzle · Clerk · Stripe</p>
+      <p><a href="https://github.com/itsyashbisht/IntelliVault-Enterprise">Explore the code →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>NestIQ</h3>
+      <p>Hotel discovery and booking platform with natural-language search, streaming property chat, and a custom tool-calling concierge that checks availability and calculates prices before checkout.</p>
+      <p><strong>Stack:</strong> Next.js · Express · MongoDB · Groq · Razorpay</p>
+      <p><a href="https://github.com/itsyashbisht/nestIQ-client">Frontend</a> · <a href="https://github.com/itsyashbisht/nestIQ-server">Backend and agent loop →</a></p>
+    </td>
+  </tr>
+</table>
+
+## Systems behind the features
+
+| Concern | How I've handled it |
+| --- | --- |
+| **Tenant isolation** | Workspace-scoped data access and API-layer role checks in IntelliVault. |
+| **Retrieval quality** | pgvector and PostgreSQL full-text search, fused with reciprocal rank fusion and reranked before answer generation. |
+| **Agent control** | A hand-rolled tool loop in NestIQ; database queries determine availability and prices, while the model handles conversation and tool selection. |
+| **Billing integrity** | Server-side usage limits and Stripe webhook verification in IntelliVault; Razorpay signature verification in NestIQ. |
+
+```text
+IntelliVault  document → parse/chunk → embed/index → hybrid search → rerank → cited answer → evaluation
+NestIQ       request → model → tool call → database check → response → booking checkout
+```
+
+## Core stack
+
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS
+- **Backend:** Node.js, Express, Next.js Route Handlers, Cloudflare Workers
+- **Data:** PostgreSQL, pgvector, Drizzle ORM, MongoDB, Cloudflare D1
+- **AI:** RAG, tool calling, streaming; OpenAI, Gemini, Groq, AWS Bedrock
+- **Product integrations:** Clerk, Stripe, Razorpay
+
+---
+
+Previously, I worked on an Electron and React desktop application at **SoftworkerAI**. I'm interested in full-stack and AI engineering roles with product teams building useful software at scale.
